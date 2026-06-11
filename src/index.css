@@ -1,0 +1,52 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;450;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  
+  /* Custom Vinotinto Palette & Brand colors as custom utility vars if useful, though we can use Tailwind's arbitrary hex values, custom vars make it clean */
+  --color-vinotinto-50: #fdf2f4;
+  --color-vinotinto-100: #fbe5e9;
+  --color-vinotinto-200: #f7ced6;
+  --color-vinotinto-500: #800020; /* Deep Burgundy */
+  --color-vinotinto-600: #722f37; /* Warm Wine Red */
+  --color-vinotinto-700: #5c1825;
+  --color-vinotinto-800: #490f1a;
+  --color-vinotinto-900: #30050e;
+  --color-vinotinto-950: #1c0106;
+}
+
+/* Custom classy animations and styles */
+@keyframes goldGlow {
+  0%, 100% {
+    text-shadow: 0 0 4px rgba(217, 119, 6, 0.4);
+  }
+  50% {
+    text-shadow: 0 0 12px rgba(251, 191, 36, 0.8);
+  }
+}
+
+.gold-glow {
+  animation: goldGlow 3s infinite ease-in-out;
+}
+
+/* Custom scrollbars for the matches container to make it clean */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(114, 47, 55, 0.2);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(114, 47, 55, 0.5);
+}
